@@ -25,8 +25,4 @@ jobs:
     with:
       localregistry: "https://github.com/ITensor/ITensorRegistry.git"
       pkgs: |
-        [
-              "FusionTensors",
-              "GradedArrays",
-              "KroneckerArrays"
-            ]
+        []
